@@ -11,6 +11,14 @@
 
 ## ლექციები
 ---
+- 📚 წინა წლების მეორე შუალედური გამოცდები: [2023](https://docs.google.com/document/d/16Ypk44ySKXysPR2yPHZIPSWhgnGqhg6J/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link); [2022](https://docs.google.com/document/d/1oC0tGRyfQ5d9ZozSiZjOSILTCxOygarU/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link); [2024](https://docs.google.com/document/d/10sGjad_UCjOObJ129mnp2FgTxUOQu2BH/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=sharing);
+
+### ლექცია 9 — ინტეგრირება მართკუთხედის და ტრაპეციის მეთოდებით
+
+- 🖥️ [სქრინი](https://drive.google.com/file/d/18ZCH7Qa13PlVKXPPyK4wxyCeLXCDY7xD/view?usp=drive_link)
+- 🧮 ფაილები: [Lect_9](https://drive.google.com/file/d/1wHCvP29dC0TOa-s26wRPD7Cuzz7A-5V4/view?usp=drive_link); [trap](https://drive.google.com/file/d/1XsLeEeasuF1fsAgErNG9RkMtc5U8AlAY/view?usp=drive_link); [integral2d](https://drive.google.com/file/d/1IiW09VHzjQwy7x0SEWyu3mDDA8ioAh5a/view?usp=drive_link);
+- 📝 დავალება: თავი 19 — რიცხვითი ინტეგრირება: 19.2 a, b, c, g; 19.3 a, b, c, g; 19.4 a, b, c, f; 19.5 a, b; 19.6 a, b;
+
 ### ლექცია 8 — ინტერპოლაცია უმცირესი კვადრატულის მეთოდით
 
 - 🖥️ [სქრინი](https://drive.google.com/file/d/1qvBgKAU8a9Wjzv2CWrQqpRKKHbUgJEL8/view?usp=drive_link)
