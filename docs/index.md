@@ -11,6 +11,13 @@
 
 ## ლექციები
 ---
+### ლექცია 10 — სიმპსონის მეთოდები
+
+- 🖥️ [სქრინი](https://drive.google.com/file/d/1prCfMp10wCjB-t9pKBKjaHojlRR_Eg6c/view?usp=drive_link)
+- 🧮 ფაილები: [Lect_10](https://drive.google.com/file/d/1UkOX9p88SnE6re3ZdfZcFfal7c2paBGT/view?usp=drive_link);
+- 📝 დავალება: თავი 19 — რიცხვითი ინტეგრირება: 19.7, 19.8, 19.10, 19.11, 19.14, 19.19, 19.23, 19.24, 19.26;
+
+
 - 📚 წინა წლების მეორე შუალედური გამოცდები: [2023](https://docs.google.com/document/d/16Ypk44ySKXysPR2yPHZIPSWhgnGqhg6J/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link); [2022](https://docs.google.com/document/d/1oC0tGRyfQ5d9ZozSiZjOSILTCxOygarU/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link); [2024](https://docs.google.com/document/d/10sGjad_UCjOObJ129mnp2FgTxUOQu2BH/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=sharing);
 
 ### ლექცია 9 — ინტეგრირება მართკუთხედის და ტრაპეციის მეთოდებით
