@@ -22,7 +22,8 @@
 - 🖥️ [სქრინი](https://drive.google.com/file/d/1ydMMjypSnLJTJUwuJEYVCnF52Y5mnXct/view?usp=drive_link)
 - 🧮 ფაილები: [Lect_13](https://drive.google.com/file/d/1iRPWg0m2SFhrq4enmTwMRozbxE5YFL79/view?usp=drive_link); [eulode](https://drive.google.com/file/d/1vXep4GBxvxjpXEKrE8-rPBGn9KhAV7Iz/view?usp=drive_link); [eulodesystem](https://drive.google.com/file/d/1CG3jig4w9ZBAkaT43M983v769o4qbz_h/view?usp=drive_link); [rk4sys](https://drive.google.com/file/d/149F6F3nO-Zx7NAzwZSE4Cx2EklVm3l4y/view?usp=drive_link); [pred_pray_model](https://drive.google.com/file/d/1Vu0Eia4J4nc4KwjtntKcVPULdbygB7UA/view?usp=drive_link);
 - 📝 დავალება: ამოცანებში 10, 11 და 13 შექმნით მოდიფიცირებული ოილერის, შუაწერტილის და დიფერენციალური განტოლებების სისტემის ამოხსნის მეთოდებს. შეგიძლიათ დანარჩენ ამოცანებში ეს მეთოდები გამოიყენოთ.
-- 📝 ამოხსენით ამოცანები: თავი 22 — საწყის პირობებიანი ამოცანები: 1 a, b, c; 2 a, b, c, e; 5; 6; 7 a; 8; 9 a; 10; 11; 13; 15; 16; 17; 19;
+- 📝 ამოხსენით ამოცანები: თავი 22 — საწყის პირობებიანი ამოცანები: 1 a, b, c; 2 a, b, c, e; 5; 6; 7 a; 8; 9 a; 10; 11; 13; 15; 16; 17; 19; 3, 4, 12, 14;
+  - თავი 23: 2, 8, 10, 13, 14, 16, 18, 19, 23, 24, 25, 31. აქ დაგჭირდებათ „stiff“ სოლვერების გამოყენება (`ode15s`).
 - 📚 წინა წლების ფინალური გამოცდები: [2024](https://docs.google.com/document/d/1n3vOAYbl9BKtc7bpEZ9AS9Uya86fszc2/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link); [2023](https://docs.google.com/document/d/1Ul2822T95pPhYfVc0Sla-kcUuD2Rae-O/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link); [2022](https://docs.google.com/document/d/1a-k-fiXXCI0uJSCa9gKHz_DWFWu2GTez/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link);
 
 ### ლექცია 12 — რიცხვითი დიფერენცირება
